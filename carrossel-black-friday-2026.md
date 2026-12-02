@@ -132,3 +132,44 @@ Extraída dos posts da Sizebay no Figma.
 
 - O repositório `larissakendrik-sizebay/Carrossel` foi clonado em `/home/user/larissakendrik-sizebay/carrossel`. Estava **vazio** (sem commits) e a sessão tem acesso só de leitura, então este arquivo não foi enviado ao GitHub.
 - Para enviar, é preciso anexar o repositório com permissão de escrita.
+
+## 9. Regra para posts e carrosséis: texto com altura da maiúscula até a linha base
+
+**Em todo post e carrossel, todo texto deve ter o corte vertical (Vertical trim) em "Cap height to baseline".** No Plugin API isso é `leadingTrim = 'CAP_HEIGHT'`. Vale para títulos, subtextos, números, tags, botões, rótulos e citações.
+
+Consequências práticas (aplicadas no frame `445:2702`, "02122026 Dados Black"):
+
+- **Frames não cortam o conteúdo.** Desligue o corte nos frames que contêm texto (`clipsContent = false`). Com o trim, as hastes de g, p, j e vírgulas passam do limite do texto e seriam cortadas.
+- **O espaçamento é medido da linha base à maiúscula seguinte.** O texto não tem mais margem de entrelinha, então todo espaçamento é recalibrado e os blocos são centralizados no espaço livre.
+- **Espaçamento no próprio auto layout**, nunca em frames de gap ou spacer.
+
+**Medidas usadas no carrossel Black Friday 2026 (1080x1440):**
+
+| Elemento | Valor |
+|----------|-------|
+| Margem lateral e superior | 80 |
+| Tag | altura 62 (padding vertical 20) |
+| Tag → Título | 72 |
+| Título → Subtítulo (dentro do grupo Título) | 56 |
+| Título → Conteúdo | 72 |
+| Conteúdo → Rodapé | 72 (rodapé em y = 1344) |
+| Entre blocos de conteúdo | 64 |
+| Número destaque → legenda | 64 (card 02) / 34 (card 03) |
+| Cartões de métrica | padding vertical 48, espaço entre cartões 24 |
+| Chips de ano | padding vertical 18 |
+| Citação | espaço interno 36, nome → cargo 20 |
+| Comparativo (card 03) | padding vertical 48, espaço interno 36, barra → rótulo 22 |
+
+**Tipografia fixa:**
+
+- Título: 76, Regular, negrito só no trecho-chave, altura de linha 120%, tracking -2, azul escuro `#07385A`.
+- Subtexto: 38, Regular, altura de linha 130%, cinza `#434A50`.
+- Tag: 26, SemiBold, tracking 8, azul `#2F82BC` (branca sobre fundo azul).
+- Número destaque: 250, Bold, altura de linha 90%, tracking -6, azul `#2F82BC`.
+
+## 10. Padronização do layout atualizado (frame `445:2702`)
+
+- Slides renomeados na ordem: Card 02 a Card 06.
+- Card 02: tag corrigida para "BLACK FRIDAY" (estava com o texto do card 03 e azul sobre azul), pontinhos de paginação brancos, negrito em "maior Black Friday", legenda do chip em Regular.
+- Card 06: texto de fechamento alinhado à margem de 80; citação alinhada em x = 80 do slide.
+- Ainda em aberto: o card 02 tem um subtítulo copiado do card 03 ("Na comparação entre novembro…"), e o card 01 (capa com foto) não foi reajustado por ser trabalho em andamento.

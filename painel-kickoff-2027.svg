@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024">
+  <title>Sizebay Kickoff 2027 - Painel (formas vetoriais)</title>
+  <defs>
+    <style>
+      .blue{fill:#1f4fb8}
+      .blue-d{fill:#1a3f9e}
+      .blue-t{fill:#1b5f9c}
+      .red{fill:#e82a22}
+      .yellow{fill:#fdc20c}
+      .pole{fill:#2a2a30}
+    </style>
+  </defs>
+
+  <!-- ====== FUNDO / PAINÉIS ATRÁS ====== -->
+  <g id="paineis-fundo">
+    <rect id="retangulo-amarelo-esquerda" class="yellow" x="415" y="186" width="125" height="200"/>
+    <path id="arco-azul-central" class="blue" d="M655,700 V377 A194,194 0 0 1 1043,377 V700 Z"/>
+    <path id="arco-azul-esquerda-a" class="blue" d="M411,540 V393 A119,125 0 0 1 530,268 V540 Z"/>
+    <path id="arco-azul-esquerda-b" class="blue-d" d="M530,268 A155,110 0 0 1 685,378 V760 H530 Z"/>
+    <path id="arco-vermelho-alto" class="red" d="M625,760 V390 A150,150 0 0 1 775,540 V760 Z"/>
+    <polygon id="casa-amarela" class="yellow" points="330,583 445,455 593,619 593,798 480,798 330,600"/>
+    <path id="arco-azul-escuro-direita" class="blue-d" d="M953,770 V607 A92,92 0 0 1 1137,607 V770 Z"/>
+    <path id="arco-amarelo-centro" class="yellow" d="M748,775 V728 A111,111 0 0 1 970,728 V775 Z"/>
+    <circle id="circ-vermelho-topo" class="red" cx="1102" cy="329" r="90"/>
+    <rect id="retangulo-azul-direita" class="blue" x="1096" y="336" width="144" height="160"/>
+    <polygon id="triangulo-amarelo" class="yellow" points="1090,489 1303,277 1303,489"/>
+    <rect id="retangulo-vermelho-direita" class="red" x="1137" y="489" width="174" height="319"/>
+  </g>
+
+  <!-- ====== SEMICÍRCULOS FRENTE ====== -->
+  <g id="paineis-frente">
+    <path id="semicirculo-azul-grande" class="blue" d="M179,793 A193,210 0 0 1 565,793 V810 H179 Z"/>
+    <path id="quarto-circulo-vermelho" class="red" d="M88,812 V681 A200,131 0 0 1 288,812 Z"/>
+    <path id="semicirculo-vermelho" class="red" d="M855,808 A142,150 0 0 1 1139,808 Z"/>
+    <path id="quarto-circulo-azul-direita" class="blue" d="M1311,813 V625 A174,188 0 0 1 1485,813 Z"/>
+  </g>
+
+  <!-- ====== CÍRCULOS EM HASTES ====== -->
+  <g id="circulos-esquerda-1">
+    <rect id="haste-1" class="pole" x="122" y="488" width="8" height="192"/>
+    <path id="circ-1a-azul" class="blue" d="M133,352.6 A70,70 0 1 0 133,489.4 Z"/>
+    <path id="circ-1a-vermelho" class="red" d="M133,352.6 A70,70 0 0 1 133,489.4 Z"/>
+    <path id="circ-1b-azul" class="blue" d="M128,503 A64,64 0 0 0 128,631 Z"/>
+    <path id="circ-1b-vermelho" class="red" d="M128,503 A64,64 0 0 1 128,631 Z"/>
+  </g>
+  <g id="circulos-esquerda-2">
+    <rect id="haste-2" class="pole" x="310" y="384" width="4" height="198"/>
+    <path id="circ-2a-vermelho" class="red" d="M312,258 A63,63 0 0 0 312,384 Z"/>
+    <path id="circ-2a-amarelo" class="yellow" d="M312,258 A63,63 0 0 1 312,384 Z"/>
+    <path id="circ-2b-azul" class="blue-t" d="M310,401 A58,58 0 0 0 310,517 Z"/>
+    <path id="circ-2b-amarelo" class="yellow" d="M310,401 A58,58 0 0 1 310,517 Z"/>
+  </g>
+  <g id="circulos-direita">
+    <rect id="haste-3" class="pole" x="1411" y="630" width="6" height="42"/>
+    <path id="circ-3a-amarelo" class="yellow" d="M1411,321 A84,84 0 0 0 1411,489 Z"/>
+    <path id="circ-3a-vermelho" class="red" d="M1411,321 A84,84 0 0 1 1411,489 Z"/>
+    <path id="circ-3b-amarelo" class="yellow" d="M1414,496 A67,67 0 0 0 1414,630 Z"/>
+    <path id="circ-3b-azul" class="blue" d="M1414,496 A67,67 0 0 1 1414,630 Z"/>
+  </g>
+
+  <!-- ====== TEXTO (editável; troque a fonte no Illustrator) ====== -->
+  <g id="texto" fill="#ffffff" font-family="'Google Sans','Poppins','Helvetica Neue',Arial,sans-serif">
+    <text x="724" y="386" font-size="68" font-weight="500">Sizebay</text>
+    <text x="798" y="450" font-size="28" font-weight="600">Kickoff 2027</text>
+    <text x="837" y="478" font-size="22" font-style="italic">Together We Fit</text>
+  </g>
+</svg>
